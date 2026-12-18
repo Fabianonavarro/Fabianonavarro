@@ -6,9 +6,9 @@ Especialista em Suporte Técnico Nível 2, Dados e Cloud Computing, com mais de 
 
 ## 🏆 Certificações em Destaque
 
-[![AWS Certified Cloud Practitioner](https://www.credly.com/badges/6c316864-e73b-4571-ba35-aedd487d77d4/public_url)
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/6c316864-e73b-4571-ba35-aedd487d77d4/public_url)
 
-- **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (Dez/2026) | [Verificar credencial](LINK_DO_SEU_BADGE_NO_CREDLY)
+- **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (Dez/2026) | [Verificar credencial](https://www.credly.com/badges/6c316864-e73b-4571-ba35-aedd487d77d4/public_url)
 - **Certificado de Formação Intermediária** — Análise e Desenvolvimento de Sistemas (Gran Centro Universitário, Dez/2026)
 - **Demais certificados:** [DIO / Nav Info Suporte](https://www.dio.me/users/nav_info_suporte)
 
@@ -41,9 +41,12 @@ Estou aberto a colaborações em projetos envolvendo **Python, SQL, Power BI e A
 - **Portfólio:** [portifolionavinfo.netlify.app](https://portifolionavinfo.netlify.app/)
 - **Coletor de Notícias (App no ar):** [coletornoticas-nav.streamlit.app](https://coletornoticas-nav.streamlit.app/)
 - **API REST de Clientes:** [github.com/Fabianonavarro/api_rest_cliente](https://github.com/Fabianonavarro/api_rest_cliente)
-- **LinkedIn:** [linkedin.com/in/fabiano-de-navarro](https://www.linkedin.com/in/fabiano-de-navarro)
-- **GitHub:** [github.com/Fabianonavarro](https://github.com/Fabianonavarro)
 
 ---
+
+### Mais informações
+
+- **LinkedIn:** [linkedin.com/in/fabiano-de-navarro](https://www.linkedin.com/in/fabiano-de-navarro)
+- **GitHub:** [github.com/Fabianonavarro](https://github.com/Fabianonavarro)
 
 Obrigado por visitar meu perfil. 🚀
