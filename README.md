@@ -1,61 +1,49 @@
-<h1>  👋 **Fabiano Navarro**</h1>
+# 👋 Fabiano Navarro
 
- 
-Sou um **especialista em Customer Service** e **análise de dados** com mais de **uma década de experiência** em grandes empresas. Com uma paixão inabalável por **excelência**, possuo uma mentalidade vencedora e estou sempre em busca de superar desafios e alcançar resultados excepcionais.
+Especialista em Suporte Técnico Nível 2, Dados e Cloud Computing, com mais de uma década de experiência em grandes empresas. Focado em unir infraestrutura, automação, análise de dados e soluções em nuvem para resolver problemas reais com eficiência.
 
-## 🌟 Habilidades e Experiência
+---
 
-### Suporte Técnico Abrangente
-- **Manutenção e Solução de Problemas:** Habilidade comprovada em manter e solucionar problemas em sistemas, garantindo a otimização das operações.
-- **Domínio Técnico:** Experiência em instalação, configuração, atualização e suporte de diversos programas, bancos de dados (SQL e NoSQL), Power BI e Python.
-- **Infraestrutura:** Conhecimento em internet e redes, garantindo um suporte técnico completo.
+## 🏆 Certificações em Destaque
 
-### Adaptabilidade e Pró-atividade
-- **Identificação de Necessidades:** Capacidade de identificar e adaptar instruções de operação para atender às necessidades específicas.
-- **Suporte Proativo:** Fornecimento de suporte técnico eficiente tanto para áreas de tecnologia e informática quanto para usuários internos e externos.
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](LINK_DO_SEU_BADGE_NO_CREDLY)
 
-### Orientado para Resultados
-- **Entrega de Soluções Eficazes:** Comprometimento com a entrega de soluções que atendam às necessidades dos clientes e contribuam para o sucesso da empresa.
-- **Busca pela Perfeição:** Foco em resultados excepcionais, sempre buscando superar desafios e alcançar altos padrões de qualidade.
+- **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (Dez/2026) | [Verificar credencial](LINK_DO_SEU_BADGE_NO_CREDLY)
+- **Certificado de Formação Intermediária** — Análise e Desenvolvimento de Sistemas (Gran Centro Universitário, Dez/2026)
+- **Demais certificados:** [DIO / Nav Info Suporte](https://www.dio.me/users/nav_info_suporte)
 
-### Determinação e Crescimento
-- **Mentalidade Vencedora:** Alta motivação e persistência para alcançar objetivos, mesmo diante de obstáculos.
-- **Desenvolvimento Contínuo:** Adoro aprender e desenvolver profissionalmente, buscando constantemente novas oportunidades para aprimorar minhas habilidades e conhecimentos.
+---
 
-## 👀 Interesses e Competências
+## 🛠️ Principais Competências
 
-Atualmente, estou imerso em um novo mundo de **desenvolvimento em Python** e **Power BI**, o que tem sido um desafio emocionante e enriquecedor. 
+- **Cloud & Infraestrutura:** AWS (Certified Cloud Practitioner), Microsoft Windows, Linux, Redes, Active Directory, Docker
+- **Dados & BI:** Python, SQL (MySQL, PostgreSQL, SQLite), NoSQL, Microsoft Power BI
+- **Suporte & Ferramentas:** Office 365, Automação de Rotinas, Git & GitHub
 
-### Principais Competências
-- **Microsoft Windows**
-- **SQL**
-- **Microsoft Power BI**
-- **Python**
-- **Office 365**
+---
 
-## 💞️ O que Procuro
+## 🌟 Experiência & Foco
 
-Estou aberto a **colaborações em projetos relacionados a SQL** e **Python**. Se você está buscando alguém com experiência sólida nessas áreas e uma paixão por resolver problemas e otimizar processos, vamos conversar!
+- **Suporte Técnico Abrangente:** Manutenção, diagnóstico de causa raiz e resolução de incidentes complexos, unindo infraestrutura e sistemas.
+- **Desenvolvimento & Dados:** Criação de dashboards, APIs e automações em Python e SQL para otimização de processos.
+- **Evolução Contínua:** Atualmente aprofundando estudos em Cloud Computing (AWS) e Engenharia/Análise de Dados.
 
-## 🚀 Estou Pronto para Enfrentar Desafios
+---
 
-Estou pronto para enfrentar **desafios técnicos e analíticos**. Minha experiência pode **resolver problemas**, **otimizar processos** e **fornecer insights valiosos**. Estou ansioso para discutir como posso agregar valor à sua equipe. **Entre em contato** para explorarmos juntos as oportunidades!
+## 🤝 O que Procuro
 
-## 📫   Portfólio e Contato
+Estou aberto a colaborações em projetos envolvendo **Python, SQL, Power BI e AWS**. Se você busca alguém com visão prática de infraestrutura e foco em dados para otimizar processos, vamos conversar!
 
-- **Portfólio:** https://portifolionavinfo.netlify.app/
+---
 
-**Certificados (https://www.dio.me/users/nav_info_suporte)
+## 📫 Portfólio e Contato
 
-** Coletor de Noticias (https://coletornoticas-nav.streamlit.app/)
-  
+- **Portfólio:** [portifolionavinfo.netlify.app](https://portifolionavinfo.netlify.app/)
+- **Coletor de Notícias (App no ar):** [coletornoticas-nav.streamlit.app](https://coletornoticas-nav.streamlit.app/)
+- **API REST de Clientes:** [github.com/Fabianonavarro/api_rest_cliente](https://github.com/Fabianonavarro/api_rest_cliente)
+- **LinkedIn:** [linkedin.com/in/fabiano-de-navarro](https://www.linkedin.com/in/fabiano-de-navarro)
 - **GitHub:** [github.com/Fabianonavarro](https://github.com/Fabianonavarro)
 
-- **LinkedIn:** [linkedin.com/in/fabiano-de-navarro](https://www.linkedin.com/in/fabiano-de-navarro)
+---
 
-
-
-**Obrigado por visitar meu perfil. Estou empolgado para discutir como posso contribuir para o sucesso da sua equipe!** 🚀
-
-
-
+Obrigado por visitar meu perfil. 🚀
