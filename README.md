@@ -6,7 +6,7 @@ Especialista em Suporte Técnico Nível 2, Dados e Cloud Computing, com mais de 
 
 ## 🏆 Certificações em Destaque
 
-[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](LINK_DO_SEU_BADGE_NO_CREDLY)
+[![AWS Certified Cloud Practitioner](https://www.credly.com/badges/6c316864-e73b-4571-ba35-aedd487d77d4/public_url)
 
 - **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (Dez/2026) | [Verificar credencial](LINK_DO_SEU_BADGE_NO_CREDLY)
 - **Certificado de Formação Intermediária** — Análise e Desenvolvimento de Sistemas (Gran Centro Universitário, Dez/2026)
